@@ -1,1 +1,1 @@
-# ibot-legall
+# ibot-legal
